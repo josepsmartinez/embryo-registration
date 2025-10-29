@@ -1,0 +1,12 @@
+scale:
+  z: 1.018
+  y: 0.1842
+  x: 0.1842
+
+chunking:
+  size:
+    y: 128
+    x: 128
+
+image_registration:
+  downsample_scale: 4
